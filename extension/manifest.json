@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "X (Twitter) Maximum Video Resolution",
+  "version": "1.1.0",
+  "description": "X videolarında sunulan en yüksek HLS çözünürlüğünü otomatik seçer.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://mobile.x.com/*"
+      ],
+      "js": [
+        "quality.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://mobile.x.com/*"
+      ],
+      "js": [
+        "indicator.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
