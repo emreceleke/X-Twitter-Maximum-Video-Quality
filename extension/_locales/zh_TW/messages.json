@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "zh-TW"
+  },
+  "showResolution": {
+    "message": "顯示解析度"
+  },
+  "qualityHint": {
+    "message": "螢幕上會顯示所選畫質。"
+  },
+  "saveError": {
+    "message": "無法儲存設定。"
+  },
+  "description": {
+    "message": "自動為 X 上的影片選擇可用的最高解析度。"
+  }
+}

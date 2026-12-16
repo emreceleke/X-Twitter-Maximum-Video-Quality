@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "zh-CN"
+  },
+  "showResolution": {
+    "message": "显示分辨率"
+  },
+  "qualityHint": {
+    "message": "屏幕上会显示所选画质。"
+  },
+  "saveError": {
+    "message": "无法保存设置。"
+  },
+  "description": {
+    "message": "自动为 X 上的视频选择可用的最高分辨率。"
+  }
+}

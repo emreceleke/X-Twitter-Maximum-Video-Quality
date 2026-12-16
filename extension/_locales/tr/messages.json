@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "tr"
+  },
+  "showResolution": {
+    "message": "Çözünürlüğü göster"
+  },
+  "qualityHint": {
+    "message": "Seçilen kalite ekranda gözükür."
+  },
+  "saveError": {
+    "message": "Ayar kaydedilemedi."
+  },
+  "description": {
+    "message": "X videolarında mevcut en yüksek çözünürlüğü otomatik seçer."
+  }
+}

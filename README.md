@@ -11,6 +11,8 @@ A Chrome extension that automatically plays X videos at the highest available HL
 
 Click the extension in Chrome's Extensions menu and toggle **Show resolution**. This setting defaults to on and is saved locally. Turning it off hides only the label. Maximum quality remains active.
 
+The popup and extension description follow the Chrome UI language. There are 25 locales covering 22 languages. Unsupported languages use English.
+
 ## How it works
 
 On X pages, the extension filters supported master playlists from video.twimg.com as they are read via Fetch or XMLHttpRequest. It keeps the variant with the most pixels, breaking ties by bandwidth. The player may still say **Auto**. Lower qualities are unavailable while filtering is active, so slow connections may buffer. Direct MP4 files and unsupported playlists are left unchanged.
@@ -23,11 +25,14 @@ X videolarında sunulan en yüksek HLS çözünürlüğünü otomatik seçer. [Z
 
 Uzantılar menüsünden **Çözünürlüğü göster** ayarını kapatırsan sağ üstteki etiket gizlenir. En yüksek kalite seçimi devam eder. Yavaş bağlantılarda video ara belleğe alınırken duraklayabilir.
 
+Ayar menüsü ve uzantı açıklaması Chrome arayüzünün dilini kullanır. Desteklenmeyen dillerde İngilizce gösterilir.
+
 ## Tests
 
 Run with Node.js 20 or newer.
 
     node tests/test.cjs
     node tests/check.cjs
+    node tests/locales.cjs
 
 Independent project. Not affiliated with X Corp.

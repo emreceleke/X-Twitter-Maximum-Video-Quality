@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "ko"
+  },
+  "showResolution": {
+    "message": "해상도 표시"
+  },
+  "qualityHint": {
+    "message": "선택한 화질이 화면에 표시됩니다."
+  },
+  "saveError": {
+    "message": "설정을 저장할 수 없습니다."
+  },
+  "description": {
+    "message": "X에서 동영상에 제공되는 가장 높은 해상도를 자동으로 선택합니다."
+  }
+}

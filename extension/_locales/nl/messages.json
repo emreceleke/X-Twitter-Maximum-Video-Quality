@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "nl"
+  },
+  "showResolution": {
+    "message": "Resolutie tonen"
+  },
+  "qualityHint": {
+    "message": "De gekozen kwaliteit verschijnt op het scherm."
+  },
+  "saveError": {
+    "message": "Kan de instelling niet opslaan."
+  },
+  "description": {
+    "message": "Kiest automatisch de hoogst beschikbare videoresolutie op X."
+  }
+}

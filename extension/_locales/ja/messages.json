@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "ja"
+  },
+  "showResolution": {
+    "message": "解像度を表示"
+  },
+  "qualityHint": {
+    "message": "選択した画質が画面に表示されます。"
+  },
+  "saveError": {
+    "message": "設定を保存できませんでした。"
+  },
+  "description": {
+    "message": "Xの動画で利用できる最高の解像度を自動的に選択します。"
+  }
+}

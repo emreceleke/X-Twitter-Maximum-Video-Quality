@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "id"
+  },
+  "showResolution": {
+    "message": "Tampilkan resolusi"
+  },
+  "qualityHint": {
+    "message": "Kualitas yang dipilih muncul di layar."
+  },
+  "saveError": {
+    "message": "Setelan tidak dapat disimpan."
+  },
+  "description": {
+    "message": "Otomatis memilih resolusi video tertinggi yang tersedia di X."
+  }
+}

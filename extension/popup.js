@@ -1,13 +1,13 @@
 const toggle = document.querySelector('input');
 const message = document.querySelector('small');
-const tr = chrome.i18n.getUILanguage().startsWith('tr');
-if (!tr) {
-  document.documentElement.lang = 'en';
-  document.querySelector('label span').textContent = 'Show resolution';
-  message.textContent = 'Maximum quality stays on.';
-}
+const t = key => chrome.i18n.getMessage(key);
+const locale = t('locale');
+document.documentElement.lang = locale;
+document.documentElement.dir = ['ar','he','fa'].includes(locale) ? 'rtl' : 'ltr';
+document.querySelector('label span').textContent = t('showResolution');
+message.textContent = t('qualityHint');
 const failed = () => {
-  message.textContent = tr ? 'Ayar kaydedilemedi.' : 'Could not save preference.';
+  message.textContent = t('saveError');
 };
 chrome.storage.local.get({showResolution:true}).then(({showResolution}) => {
   toggle.checked = showResolution;
@@ -17,6 +17,7 @@ toggle.onchange = async () => {
   toggle.disabled = true;
   try {
     await chrome.storage.local.set({showResolution:toggle.checked});
+    message.textContent = t('qualityHint');
   } catch {
     toggle.checked = !toggle.checked;
     failed();

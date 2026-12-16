@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "ar"
+  },
+  "showResolution": {
+    "message": "إظهار دقة الفيديو"
+  },
+  "qualityHint": {
+    "message": "تظهر الجودة المحددة على الشاشة."
+  },
+  "saveError": {
+    "message": "تعذّر حفظ الإعداد."
+  },
+  "description": {
+    "message": "يختار تلقائيًا أعلى دقة متاحة لمقاطع الفيديو على منصة X."
+  }
+}

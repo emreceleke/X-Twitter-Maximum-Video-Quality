@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "he"
+  },
+  "showResolution": {
+    "message": "הצגת רזולוציה"
+  },
+  "qualityHint": {
+    "message": "האיכות שנבחרה מופיעה על המסך."
+  },
+  "saveError": {
+    "message": "לא ניתן לשמור את ההגדרה."
+  },
+  "description": {
+    "message": "בחירה אוטומטית ברזולוציה הגבוהה ביותר הזמינה לסרטונים ב-X."
+  }
+}

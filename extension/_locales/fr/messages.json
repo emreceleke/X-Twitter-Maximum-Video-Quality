@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "fr"
+  },
+  "showResolution": {
+    "message": "Afficher la résolution"
+  },
+  "qualityHint": {
+    "message": "La qualité sélectionnée s’affiche à l’écran."
+  },
+  "saveError": {
+    "message": "Impossible d’enregistrer le réglage."
+  },
+  "description": {
+    "message": "Sélectionne automatiquement la résolution vidéo la plus élevée disponible sur X."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "pl"
+  },
+  "showResolution": {
+    "message": "Pokaż rozdzielczość"
+  },
+  "qualityHint": {
+    "message": "Wybrana jakość pojawia się na ekranie."
+  },
+  "saveError": {
+    "message": "Nie udało się zapisać ustawienia."
+  },
+  "description": {
+    "message": "Automatycznie wybiera najwyższą dostępną rozdzielczość filmów w serwisie X."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "vi"
+  },
+  "showResolution": {
+    "message": "Hiện độ phân giải"
+  },
+  "qualityHint": {
+    "message": "Chất lượng đã chọn sẽ hiện trên màn hình."
+  },
+  "saveError": {
+    "message": "Không thể lưu cài đặt."
+  },
+  "description": {
+    "message": "Tự động chọn độ phân giải video cao nhất hiện có trên X."
+  }
+}

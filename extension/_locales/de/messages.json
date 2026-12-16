@@ -1,0 +1,17 @@
+{
+  "locale": {
+    "message": "de"
+  },
+  "showResolution": {
+    "message": "Auflösung anzeigen"
+  },
+  "qualityHint": {
+    "message": "Die gewählte Qualität wird im Video angezeigt."
+  },
+  "saveError": {
+    "message": "Die Einstellung konnte nicht gespeichert werden."
+  },
+  "description": {
+    "message": "Wählt auf X automatisch die höchste verfügbare Videoauflösung aus."
+  }
+}
