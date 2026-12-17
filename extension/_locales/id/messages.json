@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "Otomatis memilih resolusi video tertinggi yang tersedia di X."
+  },
+  "rotateVideo": {
+    "message": "Putar video 90°"
   }
 }

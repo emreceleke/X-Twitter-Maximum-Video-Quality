@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "自動為 X 上的影片選擇可用的最高解析度。"
+  },
+  "rotateVideo": {
+    "message": "將影片旋轉 90°"
   }
 }

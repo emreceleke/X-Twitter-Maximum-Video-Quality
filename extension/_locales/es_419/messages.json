@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "Selecciona automáticamente la resolución de video más alta disponible en X."
+  },
+  "rotateVideo": {
+    "message": "Girar video 90°"
   }
 }

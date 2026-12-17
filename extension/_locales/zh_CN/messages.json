@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "自动为 X 上的视频选择可用的最高分辨率。"
+  },
+  "rotateVideo": {
+    "message": "将视频旋转 90°"
   }
 }

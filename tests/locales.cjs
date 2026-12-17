@@ -9,7 +9,7 @@ assert.equal(manifest.description,'__MSG_description__');
 const locales = fs.readdirSync(root+'_locales');
 async function check(locale) {
   const file = require(root+'_locales/'+locale+'/messages.json');
-  for(const key of ['description','showResolution','qualityHint','saveError','locale']) assert.ok(file[key].message.trim());
+  for(const key of ['description','rotateVideo','showResolution','qualityHint','saveError','locale']) assert.ok(file[key].message.trim());
   assert.ok(file.description.message.length<=132);
   assert.equal(file.locale.message,locale.replace('_','-'));
   if(locale==='tr') assert.equal(file.qualityHint.message,'Seçilen kalite ekranda gözükür.');
@@ -34,3 +34,4 @@ async function check(locale) {
   assert.equal(nodes.small.textContent,file.saveError.message);
 }
 Promise.all(locales.map(check)).then(()=>console.log(locales.length,'locale tests passed'));
+

@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "X에서 동영상에 제공되는 가장 높은 해상도를 자동으로 선택합니다."
+  },
+  "rotateVideo": {
+    "message": "동영상 90° 회전"
   }
 }

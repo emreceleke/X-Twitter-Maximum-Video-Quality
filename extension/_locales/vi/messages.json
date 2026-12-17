@@ -13,5 +13,8 @@
   },
   "description": {
     "message": "Tự động chọn độ phân giải video cao nhất hiện có trên X."
+  },
+  "rotateVideo": {
+    "message": "Xoay video 90°"
   }
 }

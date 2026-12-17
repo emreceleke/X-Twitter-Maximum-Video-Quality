@@ -9,7 +9,7 @@ global.document={querySelectorAll:()=>[],addEventListener:(name,fn)=>events[name
 require("../extension/indicator.js");
 queueMicrotask(()=>{ for(const [w,h,p] of [[1920,1080,"1080p"],[1080,1920,"1080p"],[720,1280,"720p"],[1280,720,"720p"],[3840,2160,"2160p"]]){
  let label;
- const target=Object.assign(new HTMLVideoElement(),{videoWidth:w,videoHeight:h,getBoundingClientRect:()=>({width:400,height:300,top:50,bottom:350}),parentElement:{append(l){label=l}}});
+ const target=Object.assign(new HTMLVideoElement(),{videoWidth:w,videoHeight:h,getBoundingClientRect:()=>({width:400,height:300,top:50,bottom:350}),parentElement:{querySelector:()=>null,append(l){label=l}}});
  events.playing({target});
  assert.equal(label.textContent,p);
  assert.match(label.style.cssText,/top:10px;right:10px/);
@@ -25,4 +25,5 @@ queueMicrotask(()=>{ for(const [w,h,p] of [[1920,1080,"1080p"],[1080,1920,"1080p
  assert.equal(label.textContent,p);
 }
 });
+
 

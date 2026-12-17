@@ -13,6 +13,8 @@ Click the extension in Chrome's Extensions menu and toggle **Show resolution**. 
 
 The popup and extension description follow the Chrome UI language. There are 25 locales covering 22 languages. Unsupported languages use English.
 
+Click the circular arrow beside Settings to rotate the picture clockwise by 90° per click. Four clicks restore the original orientation. If the player has no compatible controls, look in the upper right.
+
 ## How it works
 
 On X pages, the extension filters supported master playlists from video.twimg.com as they are read via Fetch or XMLHttpRequest. It keeps the variant with the most pixels, breaking ties by bandwidth. The player may still say **Auto**. Lower qualities are unavailable while filtering is active, so slow connections may buffer. Direct MP4 files and unsupported playlists are left unchanged.
@@ -25,6 +27,8 @@ X videolarında sunulan en yüksek HLS çözünürlüğünü otomatik seçer. [Z
 
 Uzantılar menüsünden **Çözünürlüğü göster** ayarını kapatırsan sağ üstteki etiket gizlenir. En yüksek kalite seçimi devam eder. Yavaş bağlantılarda video ara belleğe alınırken duraklayabilir.
 
+Ayarlar simgesinin yanındaki dairesel oka her tıkladığında video saat yönünde 90° döner. Dördüncü tıklamada ilk konumuna döner. Uyumlu oynatma çubuğu bulunamazsa düğme sağ üstte görünür.
+
 Ayar menüsü ve uzantı açıklaması Chrome arayüzünün dilini kullanır. Desteklenmeyen dillerde İngilizce gösterilir.
 
 ## Tests
@@ -36,3 +40,4 @@ Run with Node.js 20 or newer.
     node tests/locales.cjs
 
 Independent project. Not affiliated with X Corp.
+

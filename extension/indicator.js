@@ -26,6 +26,7 @@
     const label = document.createElement('span');
     label.setAttribute('aria-hidden','true');
     label.style.cssText = 'position:absolute;top:10px;right:10px;z-index:3;pointer-events:none;background:#10151dde;color:white;font:600 12px system-ui;padding:4px 8px;border-radius:6px';
+    if (parent.querySelector(':scope > button[data-xmax-rotate]')) label.style.right = '46px';
     label.textContent = Math.min(video.videoWidth, video.videoHeight) + 'p';
     parent.append(label);
     labels.set(video,label);
