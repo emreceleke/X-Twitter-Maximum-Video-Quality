@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Drehschaltfläche anzeigen"
+  },
+  "inBar": {
+    "message": "In der Wiedergabeleiste anzeigen"
+  },
+  "inCorner": {
+    "message": "Oben rechts anzeigen"
   }
 }

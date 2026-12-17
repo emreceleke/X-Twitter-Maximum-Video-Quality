@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Draaiknop tonen"
+  },
+  "inBar": {
+    "message": "In de afspeelbalk tonen"
+  },
+  "inCorner": {
+    "message": "Rechtsboven tonen"
   }
 }

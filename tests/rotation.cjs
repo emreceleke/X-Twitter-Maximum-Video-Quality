@@ -9,7 +9,9 @@ global.ResizeObserver=class {observe(){} disconnect(){}};
 global.requestAnimationFrame=fn=>{frame=fn;return 1};
 global.cancelAnimationFrame=()=>{frame=null};
 global.getComputedStyle=()=>({position:'relative'});
-const host={matches:()=>false,querySelectorAll:key=>key==='video'?[video]:[],querySelector:()=>null,append:b=>button=b};
+const anchor={contains:()=>false,getAttribute:()=> 'Settings',before(b){button=b;b.nextElementSibling=this;b.parentElement=this.parentElement;b.isConnected=true}};
+const host={matches:()=>false,querySelectorAll:key=>key==='video'?[video]:[anchor],querySelector:()=>null,append(b){button=b;b.parentElement=this;b.nextElementSibling=null}};
+anchor.parentElement=host;
 const style={getPropertyValue:k=>style[k]||'',getPropertyPriority:()=>'',setProperty:(k,v)=>style[k]=v};
 const video={style,isConnected:true,parentElement:host,clientWidth:640,clientHeight:360,videoWidth:1280,videoHeight:720,addEventListener(){},removeEventListener(){}};
 global.document={querySelectorAll:()=>[video],createElement:()=>({style:{},setAttribute(){},remove(){button=null}})};
@@ -22,6 +24,16 @@ setImmediate(()=>{
   assert.ok(button);
   button.onclick({preventDefault(){},stopPropagation(){}});
   assert.equal(style.rotate,'90deg');
+  assert.equal(button.nextElementSibling,anchor);
+  const originalButton=button;
+  for(const value of ['corner','bar','corner']){
+    change({rotatePosition:{newValue:value}},'local');
+    frame();
+    assert.equal(button,originalButton);
+    assert.equal(style.rotate,'90deg');
+    assert.equal(button.style.cssText.includes('position:absolute'),value==='corner');
+    assert.equal(button.nextElementSibling,value==='corner'?null:anchor);
+  }
   change({showQuality:{newValue:false}},'local');
   assert.ok(button);
   toggle(false);
@@ -31,5 +43,6 @@ setImmediate(()=>{
   toggle(true);
   frame();
   assert.ok(button);
+  assert.ok(button.style.cssText.includes('position:absolute'));
   console.log('Rotation toggle, reset and re-enable passed');
 });

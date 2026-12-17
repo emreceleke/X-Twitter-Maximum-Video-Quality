@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "إظهار زر التدوير"
+  },
+  "inBar": {
+    "message": "إظهار في شريط التشغيل"
+  },
+  "inCorner": {
+    "message": "إظهار في أعلى اليمين"
   }
 }

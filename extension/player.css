@@ -1,0 +1,1 @@
+*:has(> button[data-xmax-rotate]) > [data-xmax-quality] { right: 46px !important; }

@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "הצגת כפתור הסיבוב"
+  },
+  "inBar": {
+    "message": "הצגה בסרגל הניגון"
+  },
+  "inCorner": {
+    "message": "הצגה בפינה הימנית העליונה"
   }
 }

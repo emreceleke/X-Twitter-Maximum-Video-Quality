@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Hiện nút xoay video"
+  },
+  "inBar": {
+    "message": "Hiện trên thanh phát"
+  },
+  "inCorner": {
+    "message": "Hiện ở góc trên bên phải"
   }
 }

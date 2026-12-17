@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "회전 버튼 표시"
+  },
+  "inBar": {
+    "message": "재생 막대에 표시"
+  },
+  "inCorner": {
+    "message": "오른쪽 상단에 표시"
   }
 }

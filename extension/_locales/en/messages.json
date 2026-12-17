@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Show rotate button"
+  },
+  "inBar": {
+    "message": "Show in playback controls"
+  },
+  "inCorner": {
+    "message": "Show in the top right"
   }
 }

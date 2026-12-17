@@ -30,3 +30,30 @@ function bind(key, hint) {
 }
 bind('showQuality', t('qualityHint'));
 bind('showRotateButton', t('rotateVideo'));
+
+function bindPosition() {
+  const group = document.getElementById('position');
+  const message = document.getElementById('showRotateButton').querySelector('small');
+  document.getElementById('inBar').textContent = t('inBar');
+  document.getElementById('inCorner').textContent = t('inCorner');
+  let current;
+  chrome.storage.local.get({rotatePosition:'bar'}).then(({rotatePosition}) => {
+    current = rotatePosition === 'corner' ? 1 : 0;
+    group.elements[current].checked = true;
+    group.disabled = false;
+  }).catch(() => { message.textContent = t('saveError'); });
+  group.onchange = async ({target}) => {
+    group.disabled = true;
+    try {
+      await chrome.storage.local.set({rotatePosition:target.value});
+      current = target.value === 'corner' ? 1 : 0;
+      message.textContent = t('rotateVideo');
+    } catch {
+      group.elements[current].checked = true;
+      message.textContent = t('saveError');
+    } finally {
+      group.disabled = false;
+    }
+  };
+}
+bindPosition();

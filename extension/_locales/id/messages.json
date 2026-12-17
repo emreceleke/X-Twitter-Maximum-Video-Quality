@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Tampilkan tombol rotasi"
+  },
+  "inBar": {
+    "message": "Tampilkan di bilah pemutaran"
+  },
+  "inCorner": {
+    "message": "Tampilkan di kanan atas"
   }
 }

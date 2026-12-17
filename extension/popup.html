@@ -6,13 +6,20 @@
 body{width:260px;margin:0;padding:18px;background:#10151d;color:#f5f8fa;font:14px system-ui}
 header{color:#89d4ff;font-size:12px;font-weight:600;margin-bottom:17px}
 label{display:flex;gap:10px;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600}
-input{direction:ltr;flex:none;appearance:none;border-radius:20px;background:#566272;cursor:pointer;width:40px;height:23px;margin:0;padding:3px}
-input:before{content:"";display:block;background:white;border-radius:50%;width:17px;height:17px}
-input:checked{background:#1686cf}
-input:checked:before{transform:translateX(17px)}
+input[type=checkbox]{direction:ltr;flex:none;appearance:none;border-radius:20px;background:#566272;cursor:pointer;width:40px;height:23px;margin:0;padding:3px}
+input[type=checkbox]:before{content:"";display:block;background:white;border-radius:50%;width:17px;height:17px}
+input[type=checkbox]:checked{background:#1686cf}
+input[type=checkbox]:checked:before{transform:translateX(17px)}
 small{display:block;color:#bdcad7;margin-top:6px;font-size:12px}
 section+section{margin-top:15px;padding-top:15px;border-top:1px solid #2c3949}
 small:empty{display:none}
+
+fieldset{border:0;margin:12px 0 0;padding:0;min-width:0}
+fieldset label{font-weight:400;font-size:13px;justify-content:flex-start;padding:8px;border-radius:6px}
+fieldset label:hover{background:#1f2b3b}
+fieldset label:has(:checked){background:#16334b;color:#b3e4ff}
+input[type=radio]{margin:0;flex:none;accent-color:#49b9ff;width:16px;height:16px;cursor:pointer}
+#showRotateButton:not(:has(input[type=checkbox]:checked)) fieldset{display:none}
 </style>
 <header dir="ltr">X (Twitter) Maximum Video Quality</header>
 <section id="showQuality">
@@ -20,8 +27,12 @@ small:empty{display:none}
   <small role="status"></small>
 </section>
 <section id="showRotateButton">
-  <label><span></span><input type="checkbox" role="switch" disabled></label>
+  <label><span id="rotateLabel"></span><input type="checkbox" role="switch" disabled></label>
   <small role="status"></small>
+  <fieldset id="position" aria-labelledby="rotateLabel" disabled>
+    <label><input type="radio" name="position" value="bar"><span id="inBar"></span></label>
+    <label><input type="radio" name="position" value="corner"><span id="inCorner"></span></label>
+  </fieldset>
 </section>
 <script src="popup.js"></script>
 </html>

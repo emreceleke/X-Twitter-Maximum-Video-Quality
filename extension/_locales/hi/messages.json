@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "घुमाने का बटन दिखाएँ"
+  },
+  "inBar": {
+    "message": "प्लेबैक बार में दिखाएँ"
+  },
+  "inCorner": {
+    "message": "ऊपर दाईं ओर दिखाएँ"
   }
 }

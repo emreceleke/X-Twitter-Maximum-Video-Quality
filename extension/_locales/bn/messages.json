@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "ঘোরানোর বোতাম দেখান"
+  },
+  "inBar": {
+    "message": "প্লেব্যাক বারে দেখান"
+  },
+  "inCorner": {
+    "message": "উপরে ডানদিকে দেখান"
   }
 }

@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "显示旋转按钮"
+  },
+  "inBar": {
+    "message": "在播放控制栏中显示"
+  },
+  "inCorner": {
+    "message": "在右上角显示"
   }
 }

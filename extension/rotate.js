@@ -1,6 +1,7 @@
 (() => {
   'use strict';
   const states = new Map();
+  let corner = false;
   const title = chrome.i18n.getMessage('rotateVideo');
   const control = 'button,[role="button"]';
   const settings = /^(settings|ayarlar|einstellungen|paramètres|configuración|ajustes|impostazioni|configurações|definições|настройки|налаштування|ustawienia|instellingen|الإعدادات|تنظیمات|הגדרות|सेटिंग|সেটিংস|pengaturan|cài đặt|การตั้งค่า|設定|설정|设置)/i;
@@ -48,20 +49,27 @@
     resize.observe(video);
     video.addEventListener('resize',refresh);
     video.addEventListener('emptied',reset);
-    let inline = false, hasBar = false;
+    let inline = false;
     function place() {
       let host = video.parentElement;
       if (!host) return;
-      let fallback;
+
       for (let depth=0; host && depth<12; ++depth,host=host.parentElement) {
         if (host.matches('article,main,body,[role="article"]') || host.querySelectorAll('video').length>1) break;
-        if (!fallback && getComputedStyle(host).position !== 'static') fallback = host;
+        if (corner) {
+          if (getComputedStyle(host).position === 'static') continue;
+          if (inline || button.parentElement !== host) {
+            button.style.cssText = base+';position:absolute;top:8px;right:8px;z-index:5;background:#10151dbd';
+            host.append(button);
+            inline = false;
+          }
+          return;
+        }
         const slider = host.querySelector('[role="slider"],input[type="range"]');
         const buttons = [...host.querySelectorAll(control)].filter(b => b!==button && !b.contains(video));
         const anchor = buttons.find(b=>settings.test(b.getAttribute('aria-label') || b.title)) ||
           (slider && buttons.find(b=>b.getAttribute('aria-haspopup')==='menu'));
         if (!anchor) continue;
-        hasBar = true;
         let slot = anchor;
         while (slot.parentElement && slot.parentElement!==host &&
                ![...slot.parentElement.querySelectorAll(control)].some(b=>b!==button && b!==anchor)) {
@@ -75,13 +83,8 @@
         }
         return;
       }
-      if (inline && button.isConnected) button.remove();
-      inline=false;
-      if (hasBar) return;
-      if (fallback && button.parentElement!==fallback) {
-        button.style.cssText=base+';position:absolute;top:8px;right:8px;z-index:5;background:#10151dbd';
-        fallback.append(button);
-      }
+      if (button.isConnected) button.remove();
+      inline = false;
     }
     states.set(video,{place,dispose(){
       resize.disconnect();
@@ -129,13 +132,20 @@
     document.querySelectorAll('video').forEach(mount);
     schedule();
   }
-  let changed = false;
+  let changed = false, positionChanged = false;
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area !== 'local' || !changes.showRotateButton) return;
+    if (area !== 'local') return;
+    if (changes.rotatePosition) {
+      positionChanged = true;
+      corner = changes.rotatePosition.newValue === 'corner';
+      if (states.size) schedule();
+    }
+    if (!changes.showRotateButton) return;
     changed = true;
     update(changes.showRotateButton.newValue !== false);
   });
-  chrome.storage.local.get({showRotateButton:true}).then(({showRotateButton}) => {
+  chrome.storage.local.get({showRotateButton:true,rotatePosition:'bar'}).then(({showRotateButton,rotatePosition}) => {
+    if (!positionChanged) corner = rotatePosition === 'corner';
     if (!changed) update(showRotateButton);
   });
 })();

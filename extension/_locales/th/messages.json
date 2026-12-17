@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "แสดงปุ่มหมุนวิดีโอ"
+  },
+  "inBar": {
+    "message": "แสดงบนแถบเล่นวิดีโอ"
+  },
+  "inCorner": {
+    "message": "แสดงที่มุมขวาบน"
   }
 }

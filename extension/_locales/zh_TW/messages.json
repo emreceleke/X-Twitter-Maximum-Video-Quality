@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "顯示旋轉按鈕"
+  },
+  "inBar": {
+    "message": "顯示於播放控制列"
+  },
+  "inCorner": {
+    "message": "顯示於右上角"
   }
 }

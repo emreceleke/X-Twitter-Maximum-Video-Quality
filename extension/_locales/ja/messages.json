@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "回転ボタンを表示"
+  },
+  "inBar": {
+    "message": "再生バーに表示"
+  },
+  "inCorner": {
+    "message": "右上に表示"
   }
 }

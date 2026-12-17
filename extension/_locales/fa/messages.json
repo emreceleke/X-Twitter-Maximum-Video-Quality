@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "نمایش دکمه چرخش"
+  },
+  "inBar": {
+    "message": "نمایش در نوار پخش"
+  },
+  "inCorner": {
+    "message": "نمایش در بالا سمت راست"
   }
 }

@@ -19,5 +19,11 @@
   },
   "showRotateButton": {
     "message": "Döndürme düğmesini göster"
+  },
+  "inBar": {
+    "message": "Oynatma çubuğunda göster"
+  },
+  "inCorner": {
+    "message": "Sağ üstte göster"
   }
 }
