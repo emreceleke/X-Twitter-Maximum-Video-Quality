@@ -15,6 +15,9 @@
     "message": "Xの動画で利用できる最高の解像度を自動的に選択します。"
   },
   "rotateVideo": {
-    "message": "動画を90°回転"
+    "message": "動画を時計回りに回転"
+  },
+  "showRotateButton": {
+    "message": "回転ボタンを表示"
   }
 }

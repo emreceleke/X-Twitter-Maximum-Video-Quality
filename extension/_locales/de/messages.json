@@ -15,6 +15,9 @@
     "message": "Wählt auf X automatisch die höchste verfügbare Videoauflösung aus."
   },
   "rotateVideo": {
-    "message": "Video um 90° drehen"
+    "message": "Video im Uhrzeigersinn drehen"
+  },
+  "showRotateButton": {
+    "message": "Drehschaltfläche anzeigen"
   }
 }

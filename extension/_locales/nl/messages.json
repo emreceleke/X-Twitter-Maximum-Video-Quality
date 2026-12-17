@@ -15,6 +15,9 @@
     "message": "Kiest automatisch de hoogst beschikbare videoresolutie op X."
   },
   "rotateVideo": {
-    "message": "Video 90° draaien"
+    "message": "Video met de klok mee draaien"
+  },
+  "showRotateButton": {
+    "message": "Draaiknop tonen"
   }
 }

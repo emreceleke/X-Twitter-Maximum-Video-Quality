@@ -15,6 +15,9 @@
     "message": "Tự động chọn độ phân giải video cao nhất hiện có trên X."
   },
   "rotateVideo": {
-    "message": "Xoay video 90°"
+    "message": "Xoay video theo chiều kim đồng hồ"
+  },
+  "showRotateButton": {
+    "message": "Hiện nút xoay video"
   }
 }

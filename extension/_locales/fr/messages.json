@@ -15,6 +15,9 @@
     "message": "Sélectionne automatiquement la résolution vidéo la plus élevée disponible sur X."
   },
   "rotateVideo": {
-    "message": "Faire pivoter la vidéo de 90°"
+    "message": "Faire pivoter la vidéo dans le sens des aiguilles d’une montre"
+  },
+  "showRotateButton": {
+    "message": "Afficher le bouton de rotation"
   }
 }

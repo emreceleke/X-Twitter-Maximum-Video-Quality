@@ -15,6 +15,9 @@
     "message": "Otomatis memilih resolusi video tertinggi yang tersedia di X."
   },
   "rotateVideo": {
-    "message": "Putar video 90°"
+    "message": "Putar video searah jarum jam"
+  },
+  "showRotateButton": {
+    "message": "Tampilkan tombol rotasi"
   }
 }

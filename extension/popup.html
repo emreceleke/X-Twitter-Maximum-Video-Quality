@@ -11,9 +11,17 @@ input:before{content:"";display:block;background:white;border-radius:50%;width:1
 input:checked{background:#1686cf}
 input:checked:before{transform:translateX(17px)}
 small{display:block;color:#bdcad7;margin-top:6px;font-size:12px}
+section+section{margin-top:15px;padding-top:15px;border-top:1px solid #2c3949}
+small:empty{display:none}
 </style>
 <header dir="ltr">X (Twitter) Maximum Video Resolution</header>
-<label><span></span><input type="checkbox" role="switch" disabled></label>
-<small></small>
+<section id="showResolution">
+  <label><span></span><input type="checkbox" role="switch" disabled></label>
+  <small role="status"></small>
+</section>
+<section id="showRotateButton">
+  <label><span></span><input type="checkbox" role="switch" disabled></label>
+  <small role="status"></small>
+</section>
 <script src="popup.js"></script>
 </html>

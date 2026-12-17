@@ -15,6 +15,9 @@
     "message": "X videolarında mevcut en yüksek çözünürlüğü otomatik seçer."
   },
   "rotateVideo": {
-    "message": "Videoyu 90° döndür"
+    "message": "Videoyu saat yönünde döndür"
+  },
+  "showRotateButton": {
+    "message": "Döndürme düğmesini göster"
   }
 }

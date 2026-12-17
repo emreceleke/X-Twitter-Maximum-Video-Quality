@@ -104,7 +104,7 @@
     });
   }
   const relevant = 'video,button,[role="button"],[role="slider"]';
-  new MutationObserver(records=>{
+  const observer = new MutationObserver(records=>{
     for (const record of records) {
       for (const node of [...record.addedNodes,...record.removedNodes]) {
         if (node.nodeType!==1 || !(node.matches(relevant)||node.querySelector(relevant))) continue;
@@ -115,7 +115,27 @@
         schedule();
       }
     }
-  }).observe(document,{subtree:true,childList:true});
-  document.querySelectorAll('video').forEach(mount);
-  schedule();
+  });
+  function update(enabled) {
+    if (!enabled) {
+      observer.disconnect();
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+      for (const state of states.values()) state.dispose();
+      states.clear();
+      return;
+    }
+    observer.observe(document,{subtree:true,childList:true});
+    document.querySelectorAll('video').forEach(mount);
+    schedule();
+  }
+  let changed = false;
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area !== 'local' || !changes.showRotateButton) return;
+    changed = true;
+    update(changes.showRotateButton.newValue !== false);
+  });
+  chrome.storage.local.get({showRotateButton:true}).then(({showRotateButton}) => {
+    if (!changed) update(showRotateButton);
+  });
 })();

@@ -15,6 +15,9 @@
     "message": "Automatycznie wybiera najwyższą dostępną rozdzielczość filmów w serwisie X."
   },
   "rotateVideo": {
-    "message": "Obróć film o 90°"
+    "message": "Obróć film zgodnie z ruchem wskazówek zegara"
+  },
+  "showRotateButton": {
+    "message": "Pokaż przycisk obracania"
   }
 }

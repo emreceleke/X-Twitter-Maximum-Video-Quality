@@ -15,6 +15,9 @@
     "message": "Seleziona automaticamente la risoluzione video più alta disponibile su X."
   },
   "rotateVideo": {
-    "message": "Ruota video di 90°"
+    "message": "Ruota il video in senso orario"
+  },
+  "showRotateButton": {
+    "message": "Mostra pulsante di rotazione"
   }
 }
