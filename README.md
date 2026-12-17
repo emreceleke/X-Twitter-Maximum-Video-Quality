@@ -1,15 +1,15 @@
-# X (Twitter) Maximum Video Resolution
+# X (Twitter) Maximum Video Quality
 
-A Chrome extension that automatically plays X videos at the highest available HLS resolution. A short **1080p** or **720p** label in the top right shows the actual playback resolution.
+A Chrome extension that automatically plays X videos at the highest available HLS quality. A short **1080p** or **720p** label in the top right shows the actual playback quality.
 
 ## Install
 
-1. Download [X-Max.zip](https://github.com/emreceleke/X-Twitter-Maximum-Video-Resolution/releases/latest/download/X-Max.zip) and extract it to a permanent folder.
+1. Download [X-Max.zip](https://github.com/emreceleke/X-Twitter-Maximum-Video-Quality/releases/latest/download/X-Max.zip) and extract it to a permanent folder.
 2. Open `chrome://extensions/` and enable **Developer mode**.
 3. Click **Load unpacked** and select the folder containing manifest.json. For a source checkout, select the **extension** folder.
 4. Reload open X tabs.
 
-Click the extension in Chrome's Extensions menu and toggle **Show resolution**. This setting defaults to on and is saved locally. Turning it off hides only the label. Maximum quality remains active.
+Click the extension in Chrome's Extensions menu and toggle **Show quality**. This setting defaults to on and is saved locally. Turning it off hides only the label. Maximum quality remains active.
 
 The popup and extension description follow the Chrome UI language. There are 25 locales covering 22 languages. Unsupported languages use English.
 
@@ -23,9 +23,9 @@ The label uses the shorter video dimension for both portrait and landscape playb
 
 ## Türkçe
 
-X videolarında sunulan en yüksek HLS çözünürlüğünü otomatik seçer. [ZIP dosyasını indir](https://github.com/emreceleke/X-Twitter-Maximum-Video-Resolution/releases/latest/download/X-Max.zip), kalıcı bir klasöre çıkar ve Chrome'un Uzantılar sayfasında **Geliştirici modu** seçeneğini aç. **Paketlenmemiş öğe yükle** ile manifest.json dosyasının bulunduğu klasörü seç. Açık X sekmelerini yenile.
+X videolarında sunulan en yüksek video kalitesini otomatik seçer. [ZIP dosyasını indir](https://github.com/emreceleke/X-Twitter-Maximum-Video-Quality/releases/latest/download/X-Max.zip), kalıcı bir klasöre çıkar ve Chrome'un Uzantılar sayfasında **Geliştirici modu** seçeneğini aç. **Paketlenmemiş öğe yükle** ile manifest.json dosyasının bulunduğu klasörü seç. Açık X sekmelerini yenile.
 
-Uzantılar menüsünden **Çözünürlüğü göster** ayarını kapatırsan sağ üstteki etiket gizlenir. En yüksek kalite seçimi devam eder. Yavaş bağlantılarda video ara belleğe alınırken duraklayabilir.
+Uzantılar menüsünden **Kaliteyi göster** ayarını kapatırsan sağ üstteki etiket gizlenir. En yüksek kalite seçimi devam eder. Yavaş bağlantılarda video ara belleğe alınırken duraklayabilir.
 
 **Döndürme düğmesini göster** ayarını kapattığında düğme gizlenir ve görüntü ilk konumuna döner. Ayarlar simgesinin yanındaki dairesel oka her tıkladığında video saat yönünde 90° döner. Dördüncü tıklamada ilk konumuna döner. Uyumlu oynatma çubuğu bulunamazsa düğme sağ üstte görünür.
 

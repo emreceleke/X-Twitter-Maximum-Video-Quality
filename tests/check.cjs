@@ -15,12 +15,12 @@ queueMicrotask(()=>{ for(const [w,h,p] of [[1920,1080,"1080p"],[1080,1920,"1080p
  assert.match(label.style.cssText,/top:10px;right:10px/);
  console.log(w,h,p);
 
- change({showResolution:{newValue:false}},'local');
+ change({showQuality:{newValue:false}},'local');
  assert.equal(label.removed,true);
  label=null;
  events.playing({target});
  assert.equal(label,null);
- change({showResolution:{newValue:true}},'local');
+ change({showQuality:{newValue:true}},'local');
  events.playing({target});
  assert.equal(label.textContent,p);
 }

@@ -2,8 +2,8 @@
   "locale": {
     "message": "pt-BR"
   },
-  "showResolution": {
-    "message": "Mostrar resolução"
+  "showQuality": {
+    "message": "Mostrar qualidade"
   },
   "qualityHint": {
     "message": "A qualidade selecionada aparece na tela."
@@ -12,7 +12,7 @@
     "message": "Não foi possível salvar a configuração."
   },
   "description": {
-    "message": "Seleciona automaticamente a maior resolução de vídeo disponível no X."
+    "message": "Seleciona automaticamente a melhor qualidade de vídeo disponível no X."
   },
   "rotateVideo": {
     "message": "Girar o vídeo no sentido horário"

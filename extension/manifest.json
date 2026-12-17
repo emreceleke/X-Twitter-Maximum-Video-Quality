@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "X (Twitter) Maximum Video Resolution",
-  "version": "1.4.0",
+  "name": "X (Twitter) Maximum Video Quality",
+  "version": "1.4.1",
   "description": "__MSG_description__",
   "content_scripts": [
     {

@@ -2,8 +2,8 @@
   "locale": {
     "message": "pl"
   },
-  "showResolution": {
-    "message": "Pokaż rozdzielczość"
+  "showQuality": {
+    "message": "Pokaż jakość"
   },
   "qualityHint": {
     "message": "Wybrana jakość pojawia się na ekranie."
@@ -12,7 +12,7 @@
     "message": "Nie udało się zapisać ustawienia."
   },
   "description": {
-    "message": "Automatycznie wybiera najwyższą dostępną rozdzielczość filmów w serwisie X."
+    "message": "Automatycznie wybiera najwyższą dostępną jakość filmów w serwisie X."
   },
   "rotateVideo": {
     "message": "Obróć film zgodnie z ruchem wskazówek zegara"

@@ -22,7 +22,7 @@ setImmediate(()=>{
   assert.ok(button);
   button.onclick({preventDefault(){},stopPropagation(){}});
   assert.equal(style.rotate,'90deg');
-  change({showResolution:{newValue:false}},'local');
+  change({showQuality:{newValue:false}},'local');
   assert.ok(button);
   toggle(false);
   assert.equal(button,null);

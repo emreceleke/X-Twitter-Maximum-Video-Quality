@@ -9,12 +9,13 @@
     if (enabled) document.querySelectorAll('video').forEach(target => show({target}));
   }
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area !== 'local' || !changes.showResolution) return;
+    if (area !== 'local' || !changes.showQuality) return;
     changed = true;
-    update(changes.showResolution.newValue !== false);
+    update(changes.showQuality.newValue !== false);
   });
-  chrome.storage.local.get({showResolution:true}).then(({showResolution}) => {
-    if (!changed) update(showResolution);
+  // Read preferences saved before v1.4.1 until the user changes the toggle.
+  chrome.storage.local.get({showQuality:null, showResolution:true}).then(({showQuality, showResolution}) => {
+    if (!changed) update(showQuality ?? showResolution);
   });
   function show({target: video}) {
     if (!enabled || !(video instanceof HTMLVideoElement) || video.paused || !video.videoWidth) return;

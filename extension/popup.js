@@ -9,14 +9,16 @@ function bind(key, hint) {
   const message = row.querySelector('small');
   row.querySelector('span').textContent = t(key);
   message.textContent = hint;
-  chrome.storage.local.get({[key]:true}).then(values => {
-    toggle.checked = values[key];
+  const defaults = key === "showQuality" ? {showQuality:null, showResolution:true} : {[key]:true};
+  chrome.storage.local.get(defaults).then(values => {
+    toggle.checked = values[key] ?? values.showResolution;
     toggle.disabled = false;
   }).catch(() => { message.textContent = t('saveError'); });
   toggle.onchange = async () => {
     toggle.disabled = true;
     try {
       await chrome.storage.local.set({[key]:toggle.checked});
+      if (key === "showQuality") chrome.storage.local.remove("showResolution").catch(() => {});
       message.textContent = hint;
     } catch {
       toggle.checked = !toggle.checked;
@@ -26,5 +28,5 @@ function bind(key, hint) {
     }
   };
 }
-bind('showResolution', t('qualityHint'));
+bind('showQuality', t('qualityHint'));
 bind('showRotateButton', t('rotateVideo'));

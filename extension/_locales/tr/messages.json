@@ -2,8 +2,8 @@
   "locale": {
     "message": "tr"
   },
-  "showResolution": {
-    "message": "Çözünürlüğü göster"
+  "showQuality": {
+    "message": "Kaliteyi göster"
   },
   "qualityHint": {
     "message": "Seçilen kalite ekranda gözükür."
@@ -12,7 +12,7 @@
     "message": "Ayar kaydedilemedi."
   },
   "description": {
-    "message": "X videolarında mevcut en yüksek çözünürlüğü otomatik seçer."
+    "message": "X videolarında mevcut en yüksek kaliteyi otomatik seçer."
   },
   "rotateVideo": {
     "message": "Videoyu saat yönünde döndür"

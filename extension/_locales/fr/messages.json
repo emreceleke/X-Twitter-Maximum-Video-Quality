@@ -2,8 +2,8 @@
   "locale": {
     "message": "fr"
   },
-  "showResolution": {
-    "message": "Afficher la résolution"
+  "showQuality": {
+    "message": "Afficher la qualité"
   },
   "qualityHint": {
     "message": "La qualité sélectionnée s’affiche à l’écran."
@@ -12,7 +12,7 @@
     "message": "Impossible d’enregistrer le réglage."
   },
   "description": {
-    "message": "Sélectionne automatiquement la résolution vidéo la plus élevée disponible sur X."
+    "message": "Sélectionne automatiquement la meilleure qualité vidéo disponible sur X."
   },
   "rotateVideo": {
     "message": "Faire pivoter la vidéo dans le sens des aiguilles d’une montre"

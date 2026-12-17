@@ -2,8 +2,8 @@
   "locale": {
     "message": "en"
   },
-  "showResolution": {
-    "message": "Show resolution"
+  "showQuality": {
+    "message": "Show quality"
   },
   "qualityHint": {
     "message": "The selected quality appears on screen."
@@ -12,7 +12,7 @@
     "message": "Could not save the setting."
   },
   "description": {
-    "message": "Automatically selects the highest available video resolution on X."
+    "message": "Automatically selects the highest available video quality on X."
   },
   "rotateVideo": {
     "message": "Rotate video clockwise"

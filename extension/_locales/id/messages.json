@@ -2,8 +2,8 @@
   "locale": {
     "message": "id"
   },
-  "showResolution": {
-    "message": "Tampilkan resolusi"
+  "showQuality": {
+    "message": "Tampilkan kualitas"
   },
   "qualityHint": {
     "message": "Kualitas yang dipilih muncul di layar."
@@ -12,7 +12,7 @@
     "message": "Setelan tidak dapat disimpan."
   },
   "description": {
-    "message": "Otomatis memilih resolusi video tertinggi yang tersedia di X."
+    "message": "Otomatis memilih kualitas video tertinggi yang tersedia di X."
   },
   "rotateVideo": {
     "message": "Putar video searah jarum jam"

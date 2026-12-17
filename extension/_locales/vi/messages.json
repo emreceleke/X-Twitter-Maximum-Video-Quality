@@ -2,8 +2,8 @@
   "locale": {
     "message": "vi"
   },
-  "showResolution": {
-    "message": "Hiện độ phân giải"
+  "showQuality": {
+    "message": "Hiện chất lượng"
   },
   "qualityHint": {
     "message": "Chất lượng đã chọn sẽ hiện trên màn hình."
@@ -12,7 +12,7 @@
     "message": "Không thể lưu cài đặt."
   },
   "description": {
-    "message": "Tự động chọn độ phân giải video cao nhất hiện có trên X."
+    "message": "Tự động chọn chất lượng video cao nhất hiện có trên X."
   },
   "rotateVideo": {
     "message": "Xoay video theo chiều kim đồng hồ"

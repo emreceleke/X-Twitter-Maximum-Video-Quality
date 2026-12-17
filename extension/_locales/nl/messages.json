@@ -2,8 +2,8 @@
   "locale": {
     "message": "nl"
   },
-  "showResolution": {
-    "message": "Resolutie tonen"
+  "showQuality": {
+    "message": "Kwaliteit tonen"
   },
   "qualityHint": {
     "message": "De gekozen kwaliteit verschijnt op het scherm."
@@ -12,7 +12,7 @@
     "message": "Kan de instelling niet opslaan."
   },
   "description": {
-    "message": "Kiest automatisch de hoogst beschikbare videoresolutie op X."
+    "message": "Kiest automatisch de hoogst beschikbare videokwaliteit op X."
   },
   "rotateVideo": {
     "message": "Video met de klok mee draaien"

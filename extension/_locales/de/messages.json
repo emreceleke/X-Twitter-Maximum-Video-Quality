@@ -2,8 +2,8 @@
   "locale": {
     "message": "de"
   },
-  "showResolution": {
-    "message": "Auflösung anzeigen"
+  "showQuality": {
+    "message": "Qualität anzeigen"
   },
   "qualityHint": {
     "message": "Die gewählte Qualität wird im Video angezeigt."
@@ -12,7 +12,7 @@
     "message": "Die Einstellung konnte nicht gespeichert werden."
   },
   "description": {
-    "message": "Wählt auf X automatisch die höchste verfügbare Videoauflösung aus."
+    "message": "Wählt auf X automatisch die höchste verfügbare Videoqualität aus."
   },
   "rotateVideo": {
     "message": "Video im Uhrzeigersinn drehen"
