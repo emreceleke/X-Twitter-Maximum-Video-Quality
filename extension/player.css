@@ -1,1 +1,14 @@
-*:has(> button[data-xmax-rotate]) > [data-xmax-quality] { right: 46px !important; }
+/* Keep the controls aligned when the pointer leaves the player. */
+[data-xmax-player] { --xmax-label-right: 46px; }
+*:has(> button[data-xmax-rotate]) > [data-xmax-quality] {
+  right: var(--xmax-label-right, 10px) !important;
+}
+@media (any-hover: hover) {
+  [data-xmax-player]:not(:hover):not(:has(button[data-xmax-rotate]:focus-visible)) {
+    --xmax-label-right: 10px;
+  }
+  [data-xmax-player]:not(:hover) button[data-xmax-rotate]:not(:focus-visible) {
+    opacity: 0;
+    pointer-events: none !important;
+  }
+}

@@ -49,7 +49,13 @@
     resize.observe(video);
     video.addEventListener('resize',refresh);
     video.addEventListener('emptied',reset);
-    let inline = false;
+    let inline = false, player;
+    function markPlayer(next) {
+      if (player === next) return;
+      player?.removeAttribute('data-xmax-player');
+      player = next;
+      player?.setAttribute('data-xmax-player','');
+    }
     function place() {
       let host = video.parentElement;
       if (!host) return;
@@ -58,6 +64,9 @@
         if (host.matches('article,main,body,[role="article"]') || host.querySelectorAll('video').length>1) break;
         if (corner) {
           if (getComputedStyle(host).position === 'static') continue;
+          // X can place a transparent input layer over the video.
+          const wrapper = host.closest('[data-testid="videoPlayer"]');
+          markPlayer(wrapper && wrapper.querySelectorAll('video').length === 1 ? wrapper : host);
           if (inline || button.parentElement !== host) {
             button.style.cssText = base+';position:absolute;top:8px;right:8px;z-index:5;background:#10151dbd';
             host.append(button);
@@ -70,6 +79,7 @@
         const anchor = buttons.find(b=>settings.test(b.getAttribute('aria-label') || b.title)) ||
           (slider && buttons.find(b=>b.getAttribute('aria-haspopup')==='menu'));
         if (!anchor) continue;
+        markPlayer(host);
         let slot = anchor;
         while (slot.parentElement && slot.parentElement!==host &&
                ![...slot.parentElement.querySelectorAll(control)].some(b=>b!==button && b!==anchor)) {
@@ -84,9 +94,11 @@
         return;
       }
       if (button.isConnected) button.remove();
+      markPlayer(null);
       inline = false;
     }
     states.set(video,{place,dispose(){
+      markPlayer(null);
       resize.disconnect();
       video.removeEventListener('resize',refresh);
       video.removeEventListener('emptied',reset);

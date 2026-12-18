@@ -13,7 +13,7 @@ Click the extension in Chrome's Extensions menu and toggle **Show quality**. Thi
 
 The popup and extension description follow the Chrome UI language. There are 25 locales covering 22 languages. Unsupported languages use English.
 
-Use **Show rotate button** to hide or restore the control. Turning it off also resets rotated videos. Click the circular arrow beside Settings to rotate the picture clockwise by 90° per click. Four clicks restore the original orientation. Choose **Show in playback controls** (default) or **Show in the top right**. Switching positions preserves the current angle.
+Use **Show rotate button** to hide or restore the control. Turning it off also resets rotated videos. Click the circular arrow beside Settings to rotate the picture clockwise by 90° per click. Four clicks restore the original orientation. Choose **Show in playback controls** (default) or **Show in the top right**. Switching positions preserves the current angle. In either position the button hides when the pointer leaves the player. Keyboard focus and touch controls remain available.
 
 ## How it works
 
@@ -27,7 +27,7 @@ X videolarında sunulan en yüksek video kalitesini otomatik seçer. [ZIP dosyas
 
 Uzantılar menüsünden **Kaliteyi göster** ayarını kapatırsan sağ üstteki etiket gizlenir. En yüksek kalite seçimi devam eder. Yavaş bağlantılarda video ara belleğe alınırken duraklayabilir.
 
-**Döndürme düğmesini göster** ayarını kapattığında düğme gizlenir ve görüntü ilk konumuna döner. Ayarlar simgesinin yanındaki dairesel oka her tıkladığında video saat yönünde 90° döner. Dördüncü tıklamada ilk konumuna döner. Düğme açıkken **Oynatma çubuğunda göster** (varsayılan) veya **Sağ üstte göster** seçeneklerinden birini seçebilirsin. Konumu değiştirdiğinde videonun açısı korunur.
+**Döndürme düğmesini göster** ayarını kapattığında düğme gizlenir ve görüntü ilk konumuna döner. Ayarlar simgesinin yanındaki dairesel oka her tıkladığında video saat yönünde 90° döner. Dördüncü tıklamada ilk konumuna döner. Düğme açıkken **Oynatma çubuğunda göster** (varsayılan) veya **Sağ üstte göster** seçeneklerinden birini seçebilirsin. Konumu değiştirdiğinde videonun açısı korunur. Her iki konumda da fare oynatıcıdan çıkınca düğme gizlenir. Klavye ve dokunmatik ekran desteği devam eder.
 
 Ayar menüsü ve uzantı açıklaması Chrome arayüzünün dilini kullanır. Desteklenmeyen dillerde İngilizce gösterilir.
 
